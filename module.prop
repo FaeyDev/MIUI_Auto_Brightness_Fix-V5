@@ -1,0 +1,7 @@
+id=miui-autobrightness-fix
+name=MIUI Auto Brightness Fix
+version=v5
+versionCode=1
+author=Arddy1
+description=This module changes MIUI default auto brightness which is too dark/bright become more convenient for eyes. Works on MIUI based roms.
+minMagisk=1500
